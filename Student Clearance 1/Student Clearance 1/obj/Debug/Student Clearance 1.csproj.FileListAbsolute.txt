@@ -1,0 +1,10 @@
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\bin\Debug\Student Clearance 1.exe.config
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\bin\Debug\Student Clearance 1.exe
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\bin\Debug\Student Clearance 1.pdb
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.csproj.AssemblyReference.cache
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.csproj.SuggestedBindingRedirects.cache
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student_Clearance_1.Properties.Resources.resources
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.csproj.GenerateResource.cache
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.csproj.CoreCompileInputs.cache
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.exe
+D:\Mendoza, Kobe\Student Clearance 1\Student Clearance 1\obj\Debug\Student Clearance 1.pdb
